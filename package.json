@@ -19,7 +19,7 @@
     "@astrojs/renderer-react": "^0.4.1",
     "@astrojs/renderer-svelte": "^0.3.0",
     "accessible-astro-components": "^1.1.0",
-    "astro": "^0.22.20",
+    "astro": "^5.16.9",
     "astro-xelement": "^3.1.7"
   },
   "dependencies": {
